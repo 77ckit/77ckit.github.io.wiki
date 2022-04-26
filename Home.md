@@ -1,1 +1,1 @@
-Welcome to the 77ckit.github.io wiki!
+Welcome to the wiki!
